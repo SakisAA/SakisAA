@@ -1,6 +1,6 @@
 ## Hi there 👋 Καλωσήρθες στο προφίλ μου!
 
-🧑‍🎓 Studying Computer Science / Φοιτητής Πληροφορικής (3ο έτος)  
+🧑‍🎓 Studying Computer Science / Φοιτητής Πληροφορικής (4ο έτος)  
 💡 Ενδιαφέροντα: Python, CLI εργαλεία, Java, Software Development  
 📘 Μαθαίνω: Git, OOP, GUI, APIs, Βάσεις Δεδομένων  
 
